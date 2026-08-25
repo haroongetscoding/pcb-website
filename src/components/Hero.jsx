@@ -10,7 +10,7 @@ export default function Hero() {
       gsap.fromTo('.hero__word', { y: 100, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.08, duration: 0.9, ease: 'power4.out', delay: 0.2 })
       gsap.fromTo('.hero__sub', { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, delay: 0.8 })
       gsap.fromTo('.hero__cta', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, delay: 1 })
-      gsap.to('.hero__star-img', { rotation: 360, duration: 120, ease: 'none', repeat: -1 })
+
     }, ref)
     return () => ctx.revert()
   }, [])
